@@ -1,0 +1,10 @@
+# FMD dataset images (~9 GB) - run `python download_dataset.py` to get them
+confocal/
+twophoton/
+widefield/
+
+# Leftovers from an interrupted download
+.fmd_download_*/
+*.tar
+
+__pycache__/
