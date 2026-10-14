@@ -1,0 +1,81 @@
+method,name,psnr,ssim
+noisy (no denoising),Confocal_BPAE_B_1,31.7708,0.8366
+noisy (no denoising),Confocal_BPAE_B_2,31.8871,0.8431
+noisy (no denoising),Confocal_BPAE_B_3,32.0905,0.8396
+noisy (no denoising),Confocal_BPAE_B_4,32.2013,0.8409
+noisy (no denoising),Confocal_BPAE_G_1,28.1248,0.7099
+noisy (no denoising),Confocal_BPAE_G_2,28.7488,0.7305
+noisy (no denoising),Confocal_BPAE_G_3,28.6150,0.7249
+noisy (no denoising),Confocal_BPAE_G_4,28.2433,0.7184
+noisy (no denoising),Confocal_BPAE_R_1,33.0234,0.8624
+noisy (no denoising),Confocal_BPAE_R_2,33.2715,0.8658
+noisy (no denoising),Confocal_BPAE_R_3,33.2687,0.8647
+noisy (no denoising),Confocal_BPAE_R_4,32.4356,0.8528
+noisy (no denoising),Confocal_FISH_1,22.8805,0.4560
+noisy (no denoising),Confocal_FISH_2,22.8580,0.4530
+noisy (no denoising),Confocal_FISH_3,22.8280,0.4529
+noisy (no denoising),Confocal_FISH_4,22.8898,0.4544
+noisy (no denoising),Confocal_MICE_1,29.3607,0.6736
+noisy (no denoising),Confocal_MICE_2,29.3277,0.6717
+noisy (no denoising),Confocal_MICE_3,29.3725,0.6746
+noisy (no denoising),Confocal_MICE_4,29.3710,0.6752
+gaussian sigma=1,Confocal_BPAE_B_1,37.6396,0.9675
+gaussian sigma=1,Confocal_BPAE_B_2,36.3914,0.9660
+gaussian sigma=1,Confocal_BPAE_B_3,38.5737,0.9696
+gaussian sigma=1,Confocal_BPAE_B_4,38.6662,0.9697
+gaussian sigma=1,Confocal_BPAE_G_1,30.6563,0.8401
+gaussian sigma=1,Confocal_BPAE_G_2,32.5646,0.8692
+gaussian sigma=1,Confocal_BPAE_G_3,32.0347,0.8614
+gaussian sigma=1,Confocal_BPAE_G_4,32.4934,0.8711
+gaussian sigma=1,Confocal_BPAE_R_1,37.0475,0.9466
+gaussian sigma=1,Confocal_BPAE_R_2,37.1931,0.9468
+gaussian sigma=1,Confocal_BPAE_R_3,35.3488,0.9259
+gaussian sigma=1,Confocal_BPAE_R_4,36.4404,0.9421
+gaussian sigma=1,Confocal_FISH_1,31.5119,0.8482
+gaussian sigma=1,Confocal_FISH_2,31.5198,0.8475
+gaussian sigma=1,Confocal_FISH_3,31.5400,0.8472
+gaussian sigma=1,Confocal_FISH_4,31.4664,0.8456
+gaussian sigma=1,Confocal_MICE_1,36.8605,0.9436
+gaussian sigma=1,Confocal_MICE_2,36.7435,0.9433
+gaussian sigma=1,Confocal_MICE_3,36.9026,0.9437
+gaussian sigma=1,Confocal_MICE_4,36.9479,0.9439
+gaussian sigma=2,Confocal_BPAE_B_1,35.7528,0.9587
+gaussian sigma=2,Confocal_BPAE_B_2,34.5055,0.9568
+gaussian sigma=2,Confocal_BPAE_B_3,36.1674,0.9600
+gaussian sigma=2,Confocal_BPAE_B_4,36.1555,0.9599
+gaussian sigma=2,Confocal_BPAE_G_1,28.4453,0.7218
+gaussian sigma=2,Confocal_BPAE_G_2,29.4138,0.7414
+gaussian sigma=2,Confocal_BPAE_G_3,29.1688,0.7359
+gaussian sigma=2,Confocal_BPAE_G_4,29.5366,0.7469
+gaussian sigma=2,Confocal_BPAE_R_1,33.3555,0.8708
+gaussian sigma=2,Confocal_BPAE_R_2,33.3659,0.8701
+gaussian sigma=2,Confocal_BPAE_R_3,32.5645,0.8539
+gaussian sigma=2,Confocal_BPAE_R_4,33.2260,0.8694
+gaussian sigma=2,Confocal_FISH_1,30.5020,0.8703
+gaussian sigma=2,Confocal_FISH_2,30.5451,0.8703
+gaussian sigma=2,Confocal_FISH_3,30.5970,0.8717
+gaussian sigma=2,Confocal_FISH_4,30.4726,0.8693
+gaussian sigma=2,Confocal_MICE_1,33.2641,0.9424
+gaussian sigma=2,Confocal_MICE_2,33.1434,0.9417
+gaussian sigma=2,Confocal_MICE_3,33.2566,0.9424
+gaussian sigma=2,Confocal_MICE_4,33.3171,0.9424
+gaussian sigma=3,Confocal_BPAE_B_1,34.0096,0.9416
+gaussian sigma=3,Confocal_BPAE_B_2,32.9065,0.9408
+gaussian sigma=3,Confocal_BPAE_B_3,34.2137,0.9425
+gaussian sigma=3,Confocal_BPAE_B_4,34.1852,0.9423
+gaussian sigma=3,Confocal_BPAE_G_1,27.2284,0.6414
+gaussian sigma=3,Confocal_BPAE_G_2,27.8959,0.6534
+gaussian sigma=3,Confocal_BPAE_G_3,27.7336,0.6500
+gaussian sigma=3,Confocal_BPAE_G_4,28.0095,0.6566
+gaussian sigma=3,Confocal_BPAE_R_1,31.7898,0.8116
+gaussian sigma=3,Confocal_BPAE_R_2,31.7946,0.8114
+gaussian sigma=3,Confocal_BPAE_R_3,31.2952,0.8039
+gaussian sigma=3,Confocal_BPAE_R_4,31.7234,0.8106
+gaussian sigma=3,Confocal_FISH_1,28.6723,0.8299
+gaussian sigma=3,Confocal_FISH_2,28.7072,0.8299
+gaussian sigma=3,Confocal_FISH_3,28.7363,0.8312
+gaussian sigma=3,Confocal_FISH_4,28.6578,0.8298
+gaussian sigma=3,Confocal_MICE_1,30.3258,0.9153
+gaussian sigma=3,Confocal_MICE_2,30.2483,0.9144
+gaussian sigma=3,Confocal_MICE_3,30.3045,0.9151
+gaussian sigma=3,Confocal_MICE_4,30.3523,0.9153

@@ -1,0 +1,83 @@
+"""Run every denoising method on the test pairs, score it, and save the results.
+
+    python main.py                               # confocal test_mix, raw noise
+    python main.py --microscope widefield --noise-level avg2
+    python main.py --export-npz                  # also save the loaded pairs to data/
+
+To add a method, write a function ``f(noisy) -> denoised`` that takes and returns
+a 2D float array in [0, 1], and add it to ``METHODS``.
+"""
+
+import argparse
+import csv
+from functools import partial
+
+import numpy as np
+
+from baseline import apply_gaussian_baseline
+from preprocessing import (
+    DATA_ROOT,
+    MICROSCOPES,
+    NOISE_LEVELS,
+    find_test_mix_pairs,
+    load_pairs,
+    save_npz,
+)
+from utils import score_model
+
+
+def no_denoising(noisy):
+    return noisy
+
+# here is where you add you denoising method
+METHODS = {
+    "noisy (no denoising)": no_denoising,
+    "gaussian sigma=1": partial(apply_gaussian_baseline, sigma=1.0),
+    "gaussian sigma=2": partial(apply_gaussian_baseline, sigma=2.0),
+    "gaussian sigma=3": partial(apply_gaussian_baseline, sigma=3.0),
+}
+
+
+def evaluate(method, noisy, gt):
+    """Score ``method`` on each image; returns a list of ``(psnr, ssim)``."""
+    scores = []
+    for noisy_image, gt_image in zip(noisy, gt):
+        denoised = np.clip(method(noisy_image.copy()), 0.0, 1.0)
+        scores.append(score_model(denoised, gt_image))
+    return scores
+
+
+def main():
+    parser = argparse.ArgumentParser(description="Denoise and score FMD test pairs")
+    parser.add_argument("--microscope", default="confocal", choices=MICROSCOPES)
+    parser.add_argument("--noise-level", default="raw", choices=NOISE_LEVELS)
+    parser.add_argument("--export-npz", action="store_true", help="also save the pairs to data/")
+    args = parser.parse_args()
+    tag = f"{args.microscope}_test_mix_{args.noise_level}"
+
+    names, noisy, gt = load_pairs(find_test_mix_pairs(args.microscope, args.noise_level))
+    print(f"loaded {len(names)} {tag} pairs of shape {noisy.shape[1:]}")
+    if args.export_npz:
+        out = DATA_ROOT / "data" / f"{tag}.npz"
+        save_npz(out, names, noisy, gt)
+        print(f"wrote {out}")
+
+    rows = []
+    print(f"\n{'method':<24} {'mean PSNR':>10} {'mean SSIM':>10}")
+    for method_name, method in METHODS.items():
+        scores = evaluate(method, noisy, gt)
+        rows += [(method_name, n, ps, ss) for n, (ps, ss) in zip(names, scores)]
+        mean_psnr, mean_ssim = np.mean(scores, axis=0)
+        print(f"{method_name:<24} {mean_psnr:>10.4f} {mean_ssim:>10.4f}")
+
+    out = DATA_ROOT / "results" / f"{tag}_scores.csv"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with open(out, "w", newline="") as f:
+        writer = csv.writer(f)
+        writer.writerow(["method", "name", "psnr", "ssim"])
+        writer.writerows((m, n, f"{ps:.4f}", f"{ss:.4f}") for m, n, ps, ss in rows)
+    print(f"\nper-image scores written to {out}")
+
+
+if __name__ == "__main__":
+    main()

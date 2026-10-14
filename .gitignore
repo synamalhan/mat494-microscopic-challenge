@@ -3,8 +3,12 @@ confocal/
 twophoton/
 widefield/
 
+# Exported arrays - run `python preprocessing.py` to regenerate
+data/
+
 # Leftovers from an interrupted download
 .fmd_download_*/
 *.tar
 
 __pycache__/
+.venv/

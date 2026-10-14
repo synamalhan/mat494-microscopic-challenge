@@ -51,3 +51,45 @@ Inside each of these are folders `1` … `20`, one per field of view. `raw/` and
 Field of view `19` is the paper's test split.
 
 `test_mix/` is the paper's mixed test set (one image per field of view and noise level), split so each microscope folder gets its own images.
+
+## Preprocessing
+
+```bash
+pip install -r requirements.txt
+```
+
+`preprocessing.py` loads noisy/ground-truth pairs as float64 arrays in `[0, 1]`, the format `utils.score_model` expects:
+
+```python
+import numpy as np
+from preprocessing import find_test_mix_pairs, load_pairs, to_patch_matrix, from_patch_matrix
+from utils import score_model
+
+names, noisy, gt = load_pairs(find_test_mix_pairs("confocal"))  # noisy, gt: (20, 512, 512)
+
+denoised = my_conv_denoiser(noisy[0])           # convolution: use the 2D image directly
+U, S, Vt = np.linalg.svd(noisy[0])              # SVD on the whole image
+M = to_patch_matrix(noisy[0], patch_size=8)     # patch SVD: (n_patches, 64) matrix
+image = from_patch_matrix(M, noisy[0].shape, patch_size=8)
+
+print(names[0], score_model(denoised, gt[0]))   # (PSNR, SSIM)
+```
+
+`find_set_pairs("Confocal_FISH", fov=19)` gives the 50 raw captures of one field of view against its ground truth.
+`python preprocessing.py` exports the test_mix pairs to `data/confocal_test_mix_raw.npz` (read it back with `load_npz`).
+
+## Running everything
+
+`python main.py` loads the test pairs, runs every method in `METHODS`, prints mean PSNR/SSIM per method and writes per-image scores to `results/<microscope>_test_mix_<noise-level>_scores.csv`.
+To add a method, write a function that takes the noisy 2D array and returns the denoised one, then add it to `METHODS` in `main.py`.
+Options: `--microscope`, `--noise-level`, `--export-npz`.
+
+## Baseline
+
+`pytest -s` scores the raw noisy image against ground truth with no denoising, which is the number any method has to beat.
+Per-image scores are written to `results/baseline_noisy_vs_gt.csv`.
+
+| Confocal test_mix (raw) | PSNR (dB) | SSIM |
+|---|---|---|
+| `Confocal_FISH_1` | 22.88 | 0.456 |
+| Mean over all 20 images | 29.13 | 0.710 |
