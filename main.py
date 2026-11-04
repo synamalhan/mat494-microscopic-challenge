@@ -14,7 +14,7 @@ from functools import partial
 
 import numpy as np
 
-from baseline import apply_gaussian_baseline
+from baseline import apply_gaussian_baseline, save_gaussian_preview
 from preprocessing import (
     DATA_ROOT,
     MICROSCOPES,
@@ -52,11 +52,17 @@ def main():
     parser.add_argument("--microscope", default="confocal", choices=MICROSCOPES)
     parser.add_argument("--noise-level", default="raw", choices=NOISE_LEVELS)
     parser.add_argument("--export-npz", action="store_true", help="also save the pairs to data/")
+    parser.add_argument("--preview", action="store_true", help="save a Gaussian blur comparison for the first pair")
     args = parser.parse_args()
     tag = f"{args.microscope}_test_mix_{args.noise_level}"
 
     names, noisy, gt = load_pairs(find_test_mix_pairs(args.microscope, args.noise_level))
     print(f"loaded {len(names)} {tag} pairs of shape {noisy.shape[1:]}")
+    if args.preview:
+        preview_index = names.index("Confocal_FISH_1") if "Confocal_FISH_1" in names else 0
+        preview_path = DATA_ROOT / "results" / f"{tag}_gaussian_preview_{names[preview_index]}.png"
+        save_gaussian_preview(noisy[preview_index], gt[preview_index], preview_path)
+        print(f"Gaussian comparison preview written to {preview_path}")
     if args.export_npz:
         out = DATA_ROOT / "data" / f"{tag}.npz"
         save_npz(out, names, noisy, gt)

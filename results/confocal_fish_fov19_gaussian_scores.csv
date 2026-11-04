@@ -1,0 +1,201 @@
+method,name,psnr,ssim
+noisy (no denoising),Confocal_FISH_19_HV140_P100510000,22.7052,0.4491
+noisy (no denoising),Confocal_FISH_19_HV140_P100510001,22.7395,0.4524
+noisy (no denoising),Confocal_FISH_19_HV140_P100510002,22.7218,0.4495
+noisy (no denoising),Confocal_FISH_19_HV140_P100510003,22.7659,0.4509
+noisy (no denoising),Confocal_FISH_19_HV140_P100510004,22.7438,0.4493
+noisy (no denoising),Confocal_FISH_19_HV140_P100510005,22.7502,0.4490
+noisy (no denoising),Confocal_FISH_19_HV140_P100510006,22.7801,0.4505
+noisy (no denoising),Confocal_FISH_19_HV140_P100510007,22.7852,0.4487
+noisy (no denoising),Confocal_FISH_19_HV140_P100510008,22.7811,0.4510
+noisy (no denoising),Confocal_FISH_19_HV140_P100510009,22.8137,0.4514
+noisy (no denoising),Confocal_FISH_19_HV140_P100510010,22.7790,0.4493
+noisy (no denoising),Confocal_FISH_19_HV140_P100510011,22.8133,0.4514
+noisy (no denoising),Confocal_FISH_19_HV140_P100510012,22.8280,0.4529
+noisy (no denoising),Confocal_FISH_19_HV140_P100510013,22.8534,0.4501
+noisy (no denoising),Confocal_FISH_19_HV140_P100510014,22.8703,0.4536
+noisy (no denoising),Confocal_FISH_19_HV140_P100510015,22.8580,0.4530
+noisy (no denoising),Confocal_FISH_19_HV140_P100510016,22.8595,0.4532
+noisy (no denoising),Confocal_FISH_19_HV140_P100510017,22.8749,0.4541
+noisy (no denoising),Confocal_FISH_19_HV140_P100510018,22.9057,0.4549
+noisy (no denoising),Confocal_FISH_19_HV140_P100510019,22.8789,0.4561
+noisy (no denoising),Confocal_FISH_19_HV140_P100510020,22.8882,0.4559
+noisy (no denoising),Confocal_FISH_19_HV140_P100510021,22.8790,0.4506
+noisy (no denoising),Confocal_FISH_19_HV140_P100510022,22.8439,0.4562
+noisy (no denoising),Confocal_FISH_19_HV140_P100510023,22.8657,0.4541
+noisy (no denoising),Confocal_FISH_19_HV140_P100510024,22.8554,0.4547
+noisy (no denoising),Confocal_FISH_19_HV140_P100510025,22.8565,0.4533
+noisy (no denoising),Confocal_FISH_19_HV140_P100510026,22.8898,0.4544
+noisy (no denoising),Confocal_FISH_19_HV140_P100510027,22.9149,0.4534
+noisy (no denoising),Confocal_FISH_19_HV140_P100510028,22.8626,0.4546
+noisy (no denoising),Confocal_FISH_19_HV140_P100510029,22.8805,0.4560
+noisy (no denoising),Confocal_FISH_19_HV140_P100510030,22.8751,0.4560
+noisy (no denoising),Confocal_FISH_19_HV140_P100510031,22.8213,0.4526
+noisy (no denoising),Confocal_FISH_19_HV140_P100510032,22.8562,0.4524
+noisy (no denoising),Confocal_FISH_19_HV140_P100510033,22.8087,0.4525
+noisy (no denoising),Confocal_FISH_19_HV140_P100510034,22.8346,0.4534
+noisy (no denoising),Confocal_FISH_19_HV140_P100510035,22.8431,0.4533
+noisy (no denoising),Confocal_FISH_19_HV140_P100510036,22.8231,0.4513
+noisy (no denoising),Confocal_FISH_19_HV140_P100510037,22.8157,0.4523
+noisy (no denoising),Confocal_FISH_19_HV140_P100510038,22.7799,0.4519
+noisy (no denoising),Confocal_FISH_19_HV140_P100510039,22.7917,0.4521
+noisy (no denoising),Confocal_FISH_19_HV140_P100510040,22.7866,0.4530
+noisy (no denoising),Confocal_FISH_19_HV140_P100510041,22.8013,0.4509
+noisy (no denoising),Confocal_FISH_19_HV140_P100510042,22.7666,0.4528
+noisy (no denoising),Confocal_FISH_19_HV140_P100510043,22.7912,0.4516
+noisy (no denoising),Confocal_FISH_19_HV140_P100510044,22.7561,0.4503
+noisy (no denoising),Confocal_FISH_19_HV140_P100510045,22.7757,0.4519
+noisy (no denoising),Confocal_FISH_19_HV140_P100510046,22.6970,0.4492
+noisy (no denoising),Confocal_FISH_19_HV140_P100510047,22.7254,0.4493
+noisy (no denoising),Confocal_FISH_19_HV140_P100510048,22.7381,0.4515
+noisy (no denoising),Confocal_FISH_19_HV140_P100510049,22.7981,0.4513
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510000,31.3640,0.8454
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510001,31.3505,0.8458
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510002,31.3629,0.8458
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510003,31.3572,0.8470
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510004,31.3926,0.8455
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510005,31.3757,0.8450
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510006,31.4622,0.8462
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510007,31.3954,0.8455
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510008,31.4002,0.8463
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510009,31.5032,0.8479
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510010,31.4879,0.8459
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510011,31.4768,0.8466
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510012,31.5400,0.8472
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510013,31.4228,0.8466
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510014,31.5058,0.8469
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510015,31.5198,0.8475
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510016,31.4932,0.8480
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510017,31.4761,0.8468
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510018,31.4842,0.8469
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510019,31.5132,0.8479
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510020,31.5284,0.8486
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510021,31.4140,0.8453
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510022,31.4898,0.8487
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510023,31.5044,0.8469
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510024,31.5069,0.8474
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510025,31.4729,0.8461
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510026,31.4664,0.8456
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510027,31.5568,0.8475
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510028,31.5378,0.8477
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510029,31.5119,0.8482
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510030,31.5414,0.8482
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510031,31.5197,0.8482
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510032,31.5302,0.8488
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510033,31.4439,0.8467
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510034,31.4475,0.8468
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510035,31.5427,0.8478
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510036,31.4207,0.8469
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510037,31.4253,0.8465
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510038,31.4765,0.8461
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510039,31.4419,0.8455
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510040,31.4829,0.8472
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510041,31.3909,0.8464
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510042,31.4538,0.8470
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510043,31.4385,0.8465
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510044,31.3689,0.8454
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510045,31.3769,0.8458
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510046,31.3066,0.8441
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510047,31.3492,0.8443
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510048,31.3521,0.8460
+gaussian sigma=1,Confocal_FISH_19_HV140_P100510049,31.4014,0.8462
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510000,30.5602,0.8708
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510001,30.5415,0.8702
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510002,30.5502,0.8710
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510003,30.5292,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510004,30.5492,0.8705
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510005,30.5328,0.8702
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510006,30.5981,0.8712
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510007,30.5316,0.8703
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510008,30.5559,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510009,30.5811,0.8713
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510010,30.5794,0.8708
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510011,30.5519,0.8703
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510012,30.5970,0.8717
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510013,30.4805,0.8703
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510014,30.5640,0.8705
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510015,30.5451,0.8703
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510016,30.5378,0.8712
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510017,30.5265,0.8700
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510018,30.4911,0.8692
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510019,30.5201,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510020,30.5358,0.8712
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510021,30.4703,0.8690
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510022,30.5193,0.8711
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510023,30.5372,0.8699
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510024,30.5109,0.8704
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510025,30.4932,0.8698
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510026,30.4726,0.8693
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510027,30.5005,0.8695
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510028,30.5368,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510029,30.5020,0.8703
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510030,30.5121,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510031,30.5310,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510032,30.5143,0.8707
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510033,30.4979,0.8696
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510034,30.5206,0.8705
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510035,30.5862,0.8711
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510036,30.4998,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510037,30.5158,0.8706
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510038,30.5863,0.8712
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510039,30.5258,0.8692
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510040,30.5647,0.8705
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510041,30.5217,0.8704
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510042,30.5713,0.8707
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510043,30.5350,0.8704
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510044,30.5197,0.8694
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510045,30.5495,0.8704
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510046,30.4986,0.8693
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510047,30.5222,0.8696
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510048,30.5390,0.8703
+gaussian sigma=2,Confocal_FISH_19_HV140_P100510049,30.5261,0.8701
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510000,28.7501,0.8311
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510001,28.7399,0.8302
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510002,28.7361,0.8310
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510003,28.7324,0.8305
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510004,28.7391,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510005,28.7302,0.8308
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510006,28.7640,0.8311
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510007,28.7064,0.8297
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510008,28.7403,0.8307
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510009,28.7420,0.8306
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510010,28.7294,0.8306
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510011,28.7211,0.8303
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510012,28.7363,0.8312
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510013,28.6682,0.8301
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510014,28.7231,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510015,28.7072,0.8299
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510016,28.7147,0.8310
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510017,28.6925,0.8301
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510018,28.6749,0.8294
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510019,28.6929,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510020,28.7061,0.8313
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510021,28.6632,0.8293
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510022,28.6961,0.8307
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510023,28.7126,0.8300
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510024,28.6845,0.8306
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510025,28.6718,0.8301
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510026,28.6578,0.8298
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510027,28.6668,0.8294
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510028,28.6922,0.8303
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510029,28.6723,0.8299
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510030,28.6794,0.8303
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510031,28.7003,0.8301
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510032,28.6869,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510033,28.7010,0.8298
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510034,28.6939,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510035,28.7360,0.8306
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510036,28.6892,0.8302
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510037,28.7002,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510038,28.7507,0.8309
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510039,28.7142,0.8295
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510040,28.7169,0.8301
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510041,28.7070,0.8302
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510042,28.7341,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510043,28.7078,0.8303
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510044,28.7213,0.8297
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510045,28.7390,0.8304
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510046,28.6995,0.8294
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510047,28.7155,0.8296
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510048,28.7339,0.8301
+gaussian sigma=3,Confocal_FISH_19_HV140_P100510049,28.7209,0.8301
