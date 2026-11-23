@@ -1,0 +1,5 @@
+Method,Param,PSNR (dB),SSIM
+Raw Degraded (Noisy),N/A,22.705210133816664,0.4490654769331528
+Gaussian Filter (Baseline),sigma=1.2,31.674715512833664,0.8661828237591692
+Tikhonov (tuned lambda),lambda=2,31.648738244000512,0.8737141660541928
+Tikhonov (oracle lambda on this image),lambda*=1.5,31.659792673128152,0.8685639947545765

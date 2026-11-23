@@ -1,0 +1,11 @@
+area,check,result,detail
+operator,L matches scipy.ndimage.laplace(mode=reflect),pass,exact match on 7x9 random image
+operator,L symmetric,pass,max |L - L^T| = 0
+operator,null space of L^T L,pass,dimension 1 (constant images only)
+operator,largest eigenvalue of L^T L,info,59.0 (system conditioning ~ 1 + 64*lambda)
+solver,"CG vs direct spsolve, lambda=1,3,10",pass,relative error 1.3e-7 to 2.5e-7
+solver,gradient of objective at solution,pass,1e-13 to 1e-12
+solver,mean intensity preserved,pass,shift < 1e-15
+solver,"CG convergence at lambda=100, maxiter=500",fail,info=500 (stopped at maxiter); tikhonov() ignores info
+tuning,"best-PSNR lambda on tuning FOVs (FISH, not 19)",info,lambda=2 -> 35.87 dB / 0.923
+tuning,lambda=2 on test FOV 19 (50 frames),info,"31.71 dB / 0.874 (best on test: lambda=1.5, 31.74 dB)"
