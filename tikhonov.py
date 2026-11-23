@@ -9,11 +9,15 @@ def _second_diff(m):
     #gives hs x[i]-2*x(i+1)+x[i+2]?
     return sp.diags([np.ones(m-2), -2*np.ones(m-2), np.ones(m-2)], [0, 1, 2], shape=(m-2, m))
 
+def _second_diff_neumann(m):
+    D = sp.diags([np.ones(m-1), -2*np.ones(m), np.ones(m-1)], [-1, 0, 1], format='lil')
+    D[0, 0] = -1; D[-1, -1] = -1
+    return D.tocsr()
 
 def build_laplacian(h, w):
-    Lx=sp.kron(sp.eye(h), _second_diff(w))
-    Ly=sp.kron(_second_diff(h), sp.eye(w))
-    return sp.vstack([Lx, Ly]).tocsr()
+    Lx=sp.kron(sp.eye(h), _second_diff_neumann(w))
+    Ly=sp.kron(_second_diff_neumann(h), sp.eye(w).tocsr())
+    return Lx + Ly
 
 
 def _get_ltl(h, w):
