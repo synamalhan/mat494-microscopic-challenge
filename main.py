@@ -33,6 +33,8 @@ def no_denoising(noisy):
 METHODS = {
     "noisy (no denoising)": no_denoising,
     "gaussian sigma=1": partial(apply_gaussian_baseline, sigma=1.0),
+    # tuned on Confocal_FISH FOVs 1-18,20 by gaussian_tuning.py
+    "gaussian sigma=1.3 (tuned)": partial(apply_gaussian_baseline, sigma=1.3),
     "gaussian sigma=2": partial(apply_gaussian_baseline, sigma=2.0),
     "gaussian sigma=3": partial(apply_gaussian_baseline, sigma=3.0),
 }

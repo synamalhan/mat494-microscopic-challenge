@@ -94,3 +94,16 @@ Per-image scores are written to `results/baseline_noisy_vs_gt.csv`.
 |---|---|---|
 | `Confocal_FISH_1` | 22.88 | 0.456 |
 | Mean over all 20 images | 29.13 | 0.710 |
+
+## Gaussian filter
+
+`python gaussian_tuning.py` sweeps sigma from 0.6 to 2.5 on Confocal_FISH FOVs 1–18 and 20 (5 frames each), picks the best-PSNR sigma, and reports it on all 50 frames of test FOV 19.
+It writes `results/gaussian_sigma_tuning.csv` and `results/gaussian_sigma_sweep.png`.
+
+| Confocal_FISH | sigma | PSNR (dB) | SSIM |
+|---|---|---|---|
+| Tuning FOVs (95 frames) | 1.3 | 35.90 | 0.922 |
+| Test FOV 19 (50 frames) | 1.3 | 31.71 | 0.873 |
+| Test FOV 19, no denoising | – | 22.82 | 0.452 |
+
+The best sigma on the test FOV is 1.2 (31.72 dB), so the tuned value transfers well. Larger sigma raises SSIM up to about 1.6, but then PSNR starts to drop.
