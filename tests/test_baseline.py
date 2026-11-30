@@ -8,6 +8,7 @@ import csv
 import hashlib
 from pathlib import Path
 
+import cv2
 import numpy as np
 import pytest
 
@@ -18,11 +19,26 @@ from preprocessing import (
     load_pair,
     to_patch_matrix,
 )
+from baseline import apply_gaussian_baseline, save_gaussian_preview
 from utils import score_model
 
 MICROSCOPE = "confocal"
 PAIR_NAME = "Confocal_FISH_1"
 RESULTS_CSV = DATA_ROOT / "results" / "baseline_noisy_vs_gt.csv"
+
+
+def test_gaussian_baseline_softens_step_edge(tmp_path):
+    image = np.zeros((32, 32), dtype=np.float64)
+    image[:, 16:] = 1.0
+
+    blurred = apply_gaussian_baseline(image, sigma=2.0)
+
+    assert np.max(np.abs(np.diff(blurred[16]))) < np.max(np.abs(np.diff(image[16])))
+    preview_path = tmp_path / "gaussian-preview.png"
+    save_gaussian_preview(image, image, preview_path)
+    preview = cv2.imread(str(preview_path), cv2.IMREAD_COLOR)
+    assert preview is not None
+    assert preview.shape == (64, 32 * 5, 3)
 
 
 @pytest.fixture(scope="module")

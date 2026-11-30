@@ -81,6 +81,7 @@ print(names[0], score_model(denoised, gt[0]))   # (PSNR, SSIM)
 ## Running everything
 
 `python main.py` loads the test pairs, runs every method in `METHODS`, prints mean PSNR/SSIM per method and writes per-image scores to `results/<microscope>_test_mix_<noise-level>_scores.csv`.
+`python fov19_baseline.py` scores the 50 Confocal_FISH FOV 19 raw captures and writes `results/confocal_fish_fov19_gaussian_scores.csv`.
 To add a method, write a function that takes the noisy 2D array and returns the denoised one, then add it to `METHODS` in `main.py`.
 Options: `--microscope`, `--noise-level`, `--export-npz`.
 
