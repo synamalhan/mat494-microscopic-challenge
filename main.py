@@ -23,11 +23,18 @@ from preprocessing import (
     load_pairs,
     save_npz,
 )
+from svd_filter import gavish_donoho_optimal_svd, patch_svd_denoise, spectral_filtered_svd, truncated_svd
+from tikhonov import tikhonov
 from utils import score_model
 
 
 def no_denoising(noisy):
     return noisy
+
+
+def gavish_donoho_svd(noisy):
+    return gavish_donoho_optimal_svd(noisy)[0]  # drop the rank and threshold
+
 
 # here is where you add you denoising method
 METHODS = {
@@ -37,6 +44,15 @@ METHODS = {
     "gaussian sigma=1.3 (tuned)": partial(apply_gaussian_baseline, sigma=1.3),
     "gaussian sigma=2": partial(apply_gaussian_baseline, sigma=2.0),
     "gaussian sigma=3": partial(apply_gaussian_baseline, sigma=3.0),
+    "tikhonov lambda=1": partial(tikhonov, lam=1.0),
+    # tuned on Confocal_FISH FOVs 1-18,20, see results/tikhonov_lambda_tuning.csv
+    "tikhonov lambda=2 (tuned)": partial(tikhonov, lam=2.0),
+    "tikhonov lambda=4": partial(tikhonov, lam=4.0),
+    # tuned on Confocal_FISH FOVs 1-18,20 (patch svd: FOVs 1-6 only) by benchmark_all.py
+    "truncated svd k=20 (tuned)": partial(truncated_svd, k=20),
+    "gavish-donoho svd": gavish_donoho_svd,
+    "spectral svd alpha=3.16 (tuned)": partial(spectral_filtered_svd, alpha=3.16),
+    "patch svd k=4 (tuned)": partial(patch_svd_denoise, patch_size=8, stride=2, k_keep=4),
 }
 
 
@@ -71,12 +87,12 @@ def main():
         print(f"wrote {out}")
 
     rows = []
-    print(f"\n{'method':<24} {'mean PSNR':>10} {'mean SSIM':>10}")
+    print(f"\n{'method':<32} {'mean PSNR':>10} {'mean SSIM':>10}")
     for method_name, method in METHODS.items():
         scores = evaluate(method, noisy, gt)
         rows += [(method_name, n, ps, ss) for n, (ps, ss) in zip(names, scores)]
         mean_psnr, mean_ssim = np.mean(scores, axis=0)
-        print(f"{method_name:<24} {mean_psnr:>10.4f} {mean_ssim:>10.4f}")
+        print(f"{method_name:<32} {mean_psnr:>10.4f} {mean_ssim:>10.4f}")
 
     out = DATA_ROOT / "results" / f"{tag}_scores.csv"
     out.parent.mkdir(parents=True, exist_ok=True)
